@@ -1,0 +1,75 @@
+Hi
+Hi
+Good
+Hello
+What's your name?
+How are you?
+Eat
+Hi
+Hi
+Hello
+What's your name?
+Eat
+Hello
+Eat
+Hello
+Bad
+Eat
+Good
+Hi
+Hello
+What's your name?
+Hello
+Hi
+Hello
+What's your name?
+Hi
+Hello
+Hello
+What's your name?
+Hi
+Eat
+Hello
+What's your name?
+Hello
+Voice-to-Sign: Hello
+Voice-to-Sign: Sorry, I can't recognize that gesture.
+Voice-to-Sign: Sleep
+Voice-to-Sign: Sorry, I can't recognize that gesture.
+Voice-to-Sign: Sorry, I can't recognize that gesture.
+Hello
+Hi
+Eat
+[Thu May 15 14:47:28 2025] What's your name? | Mode: sign_to_voice
+[Thu May 15 14:47:57 2025] Hello | Mode: sign_to_voice
+[Thu May 15 14:48:07 2025] Hi | Mode: sign_to_voice
+[Thu May 15 14:48:14 2025] Hello | Mode: sign_to_voice
+[Thu May 15 14:48:16 2025] Good | Mode: sign_to_voice
+[Thu May 15 14:48:24 2025] Hi | Mode: sign_to_voice
+[Thu May 15 14:48:28 2025] Eat | Mode: sign_to_voice
+[Thu May 15 14:48:29 2025] Hi | Mode: sign_to_voice
+[Thu May 15 14:48:35 2025] Good | Mode: sign_to_voice
+[Thu May 15 14:48:37 2025] Hello | Mode: sign_to_voice
+[Thu May 15 14:48:39 2025] Hi | Mode: sign_to_voice
+[Thu May 15 14:48:50 2025] Good | Mode: sign_to_voice
+[Thu May 15 14:48:52 2025] Hello | Mode: sign_to_voice
+[Thu May 15 14:48:54 2025] Hi | Mode: sign_to_voice
+[Thu May 15 14:48:55 2025] Good | Mode: sign_to_voice
+[Thu May 15 14:48:57 2025] Hi | Mode: sign_to_voice
+[Thu May 15 14:49:02 2025] Eat | Mode: sign_to_voice
+[Thu May 15 14:49:03 2025] Hi | Mode: sign_to_voice
+[Thu May 15 14:49:08 2025] Eat | Mode: sign_to_voice
+[Thu May 15 14:49:10 2025] Hi | Mode: sign_to_voice
+[Thu May 15 14:53:48 2025] Hi | Mode: sign_to_voice
+[Thu May 15 14:53:50 2025] Eat | Mode: sign_to_voice
+[Thu May 15 14:53:52 2025] Hi | Mode: sign_to_voice
+[Thu May 15 14:54:02 2025] Hello | Mode: sign_to_voice
+[Thu May 15 14:58:32 2025] Hello | Mode: sign_to_voice
+[Thu May 15 15:01:42 2025] Hello | Mode: sign_to_voice
+[Thu May 15 15:01:47 2025] Hi | Mode: sign_to_voice
+[Thu May 15 15:01:53 2025] Hello | Mode: sign_to_voice
+[Thu May 15 15:01:56 2025] Hi | Mode: sign_to_voice
+[Thu May 15 15:02:01 2025] Hello | Mode: sign_to_voice
+[Thu May 15 15:25:19 2025] Hello | Mode: sign_to_voice
+[Thu May 15 15:25:27 2025] Hi | Mode: sign_to_voice
+[Thu May 15 15:25:31 2025] Hello | Mode: sign_to_voice

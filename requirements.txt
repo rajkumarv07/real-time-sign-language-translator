@@ -1,0 +1,6 @@
+opencv-python
+mediapipe
+pymongo
+pyttsx3
+tkinter
+speechrecognition
